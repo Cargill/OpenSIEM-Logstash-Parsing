@@ -13,6 +13,8 @@ on:
 jobs:
   syntax-check:
     runs-on: ubuntu-latest
+    env:
+      LS_JAVA_OPTS: "-Xms1g -Xmx4g"
 
     steps:
     - uses: actions/checkout@v4
